@@ -108,7 +108,7 @@ line.hl-co { stroke: var(--spoke); stroke-opacity: 0.35; stroke-width: 1.2px; }
 .side .plink { all: unset; cursor: pointer; font-weight: 600; color: var(--fg); text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; }
 .side .plink:hover, .side .plink:focus-visible { text-decoration-color: var(--fg); }
 .side .webl { margin-left: 8px; }
-.howlink { margin: 0; font-size: 13px; } .howlink a { color: var(--muted); } .howlink a:hover { color: var(--fg); }
+.howlink { margin: 10px 0 0; text-align: center; } .howlink a { display: inline-block; font-size: 15px; font-weight: 500; color: var(--fg); text-decoration: none; border: 1px solid var(--line); background: var(--panel); border-radius: 999px; padding: 7px 16px; transition: border-color .15s; } .howlink a:hover { border-color: var(--muted); }
 .conf { font-size: 11px; letter-spacing: 0.5px; white-space: nowrap; color: var(--muted); }
 .conf.c4 { color: var(--env); } .conf.c3 { color: var(--fg); } .conf.c2 { color: var(--child); } .conf.c1 { color: #c0392b; }
 .vnote { font-size: 12px; color: var(--muted); margin-top: 3px; line-height: 1.35; }
@@ -123,6 +123,7 @@ line.hl-co { stroke: var(--spoke); stroke-opacity: 0.35; stroke-width: 1.2px; }
 <div class="wrap">
   <header>
     <h1>DDF Funders Network</h1>
+    <p class="howlink"><a href="how-claude-built-this.html">How Claude built this →</a></p>
   </header>
 
   <div class="filters" role="group" aria-label="Filters">
@@ -159,7 +160,6 @@ line.hl-co { stroke: var(--spoke); stroke-opacity: 0.35; stroke-width: 1.2px; }
     <p><b>Line width.</b> DDF rarely publishes its own share, so lines use each program's total pool (log scale). Dashed lines mean the pool size is not published. The Mosaic Fund shows 11 of its 27 donors.</p>
     <p><b>Filled and hollow dots.</b> Each dot represents a funder. A filled dot means a public endowment figure was found, and its size shows that endowment. A hollow dashed dot means no reliable endowment figure was found, so it is drawn at a fixed size.</p>
   </details>
-  <p class="howlink"><a href="how-claude-built-this.html">How Claude built this →</a></p>
 </div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
